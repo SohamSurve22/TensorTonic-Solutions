@@ -1,0 +1,9 @@
+import numpy as np
+
+def dot_product(x: list, y: list) -> float:
+    ans = 0
+
+    for i in range(len(x)):
+        ans += x[i] * y[i]
+
+    return ans
